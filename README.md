@@ -89,9 +89,3 @@ CareerConnect is a comprehensive job portal built using the MERN stack. It offer
 ## 📄 License
 
 Distributed under the ISC License.
-
-## 📧 Contact
-
-Akanksha Nimmagadda - [GitHub](https://github.com/akankshanimmagadda)
-
-Project Link: [https://github.com/akankshanimmagadda/CareerConnect](https://github.com/akankshanimmagadda/CareerConnect)
